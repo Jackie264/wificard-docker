@@ -447,10 +447,10 @@ i18next-browser-languagedetector@^8.3.2:
   dependencies:
     "@babel/runtime" "^7.29.2"
 
-i18next@^27.2.12:
-  version "27.2.12"
-  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.12.tgz#fa8dd010c6e4a92a6254de1f316d77694a354683"
-  integrity sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==
+i18next@^27.2.16:
+  version "27.2.16"
+  resolved "https://registry.yarnpkg.com/i18next/-/i18next-27.2.16.tgz#ad1087ef8a35bd1dc94eb2868b9465f14f383422"
+  integrity sha512-eSnnyDZknNWxoqasLCZxf6VsDFwIjLKgLExelNWn74t6rR/EgSE1IJB+KulmXCp2x9AGjGhCBEGUXVfg2HkJYw==
 
 indent-string@^4.0.0:
   version "4.0.0"
